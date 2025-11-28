@@ -1,0 +1,23 @@
+{location:{name:London,region:City of London, Greater London,country:United Kingdom,lat:51.5171,lon:-0.1062,tz_id:Europe/London,localtime_epoch:1764167628,localtime:2025-11-26 14:33},alerts:{alert:[]}}
+
+location: {
+    name: New Delhi,
+    region: Delhi,
+    country: India,
+    lat: 28.6,
+    lon: 77.2,
+    tz_id: Asia/Kolkata,
+    localtime_epoch: 1764168647,
+    localtime: 2025-11-26 20:20
+  },
+  alerts: {
+    alert: []
+  }
+    name =response.name
+    region =response.region
+    country =response. country 
+    lat =response.lat 
+    lon =response.lon 
+    tz_id =response. tz_id
+    localtime_epoch =response.localtime_epoch
+    localtime =response.localtime 

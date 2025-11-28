@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> SkySync</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">SkySync</h1>
+            <ul class="nav-links" type="none">
+                <li><a href="index.html" class="nav-item">Home</a></li>
+                <li><a href="#" class="nav-item">Features</a></li>
+                <li><a href="#" class="nav-item">Pricing</a></li>
+                <li><a href="#" class="nav-item">Contact</a></li>
+            </ul>
+            <form id="searchForm" action="search" method="get">
+
+                <input type="search" class="search" id="search-input" name="query" placeholder="Search city" spellcheck="false">
+                <button type="submit" class="btn">Search</button>
+            </form>
+        </nav>
+    </header>
+    <main>
+        <div class="card" id="app">
+            <h1 id="city">Loading…</h1>
+            <div class="meta" id="localtime">—</div>
+            <div class="row">
+                <div>
+                    <p>Region: <span id="region"></span></p>
+                    <p>Country: <span id="country"></span></p>
+                    <p>Latitude: <span id="lat"></span></p>
+                    <p>Longitude: <span id="lon"></span></p>
+                    <p>Timezone: <span id="tz"></span></p>
+                </div>
+                <div style="margin-left:auto">
+                    <button class="btn" id="refreshBtn">Refresh</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

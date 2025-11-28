@@ -1,0 +1,77 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("assests/bg3.jpg");
+    background-size: cover;        /* makes it full page */
+    background-position: center;   /* centers the image */
+    background-repeat: no-repeat;  /* no repeating */
+    height: 100vh;                 /* full viewport height */
+}
+
+.navbar{
+    background-color: rgba(0, 0, 0, 0.2); /* semi-transparent black */
+    height: 60px;
+    display: flex;
+    align-items: center;          /* vertically centers items */
+    justify-content: space-between; /* spaces out logo and nav links */
+    padding: 0 20px;              /* horizontal padding */
+}
+.logo{
+    margin-left: 30px;
+    margin-top: 15px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+}
+.nav-links{
+    float: right;
+    margin-right: 50px;
+    margin-top: 15px;
+    list-style: none;
+    display: flex;          /* makes items come in a straight line */
+    gap: 30px;              /* space between items */
+}
+.nav-item{
+    display: inline-block;
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+    
+}
+.card {
+    background-color: rgba(250, 245, 109, 0.3); /* semi-transparent white */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    margin-top: 60px;
+    margin-left: 400px;
+    width: 300px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.search {
+    padding: 5px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+.btn {
+    background-color: #4c74af; /* Green */
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.btn:hover {
+    background-color: #09356f; /* Darker green on hover */
+}
